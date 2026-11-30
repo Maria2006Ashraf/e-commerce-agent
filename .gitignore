@@ -1,0 +1,13 @@
+.env
+*.db
+*.sqlite*
+__pycache__/
+*.pyc
+.venv/
+venv/
+# neonize WhatsApp session files
+*.sqlite3
+session*
+db.sqlite3
+.idea/
+.vscode/
